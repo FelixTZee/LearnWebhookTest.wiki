@@ -6,3 +6,5 @@ Deep work is necessary to wring every last drop of value out of your current int
 “Shallow Work: Noncognitively demanding, logistical-style tasks, often performed while distracted. These efforts tend to not create much new value in the world and are easy to replicate.” (6)
 
 “Spend enough time in a state of frenetic shallowness and you permanently reduce your capacity to perform deep work.” (7)
+
+Schedule in advance when you’ll use the Internet, and then avoid it altogether outside these times.
